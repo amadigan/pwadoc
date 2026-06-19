@@ -1,6 +1,6 @@
 {
   "name": "Texinfo Parser Dev Container",
-	"image": "mcr.microsoft.com/vscode/devcontainers/base:alpine",
+  "image": "mcr.microsoft.com/vscode/devcontainers/base:alpine",
   "postCreateCommand": "deno install .",
   "remoteUser": "vscode",
   "customizations": {
@@ -10,7 +10,4 @@
       ]
     }
   },
-	"features": {
-    "ghcr.io/devcontainers-community/features/deno": {}
-  }
 }
