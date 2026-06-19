@@ -1,0 +1,10 @@
+{
+  "tasks": {
+    "dev": "deno serve --host localhost --watch -R main.ts",
+    "test": "deno test --coverage=build/coverage && deno coverage --lcov build/coverage > lcov.info && rm -rf build/coverage"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1",
+    "@std/http": "jsr:@std/http@1"
+  }
+}

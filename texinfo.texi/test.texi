@@ -1,0 +1,9 @@
+\input texinfo
+
+
+@node One
+@chapter One
+
+@today{}
+
+@bye

@@ -1,0 +1,14 @@
+\input textinfo.texi
+
+@shorttitlepage Hello, Texinfo!
+@ignore
+this is a comment
+@chapter not a chapter
+@end ignore
+
+@node Chapter 1
+@chapter Hello, Texinfo!
+
+This is the first chapter of the @code{hello} program.
+
+@bye

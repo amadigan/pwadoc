@@ -1,0 +1,10 @@
+\input texinfo.tex
+@shorttitle Testing
+@c This is -*-texinfo-*-
+@comment this is a different comment
+@node Top
+@top Testin
+@verbatim
+@node verbatim node
+@end verbatim
+@bye
